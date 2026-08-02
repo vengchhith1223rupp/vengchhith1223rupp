@@ -45,6 +45,6 @@
 ## 📈 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vengchhith1223rupp&show_icons=true&theme=transparent&hide_border=true&title_color=FF2D20&icon_color=FF2D20&text_color=777BB4" alt="GitHub Stats" />
+  <!-- <img src="https://github-readme-stats.vercel.app/api? username=vengchhith1223rupp&show_icons=true&theme=transparent&hide_border=true&title_color=FF2D20&icon_color=FF2D20&text_color=777BB4" alt="GitHub Stats" /> -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=vengchhith1223rupp&theme=transparent&hide_border=true&fire=FF2D20&ring=FF2D20" alt="GitHub Streak" />
 </div>
